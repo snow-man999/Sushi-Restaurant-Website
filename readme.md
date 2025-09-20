@@ -41,3 +41,5 @@ git clone https://github.com/MuhammadTanveerAbbas/sushi-restaurant-ui/
 ## 📜 License
 
 This project is licensed under the MIT License.
+
+`If you have some questions in this project, feel free to reach out.`
